@@ -1,0 +1,22 @@
+name: Suggest a link
+description: Data, a tool, a model, a paper or a course
+title: "Add: "
+body:
+  - type: input
+    id: link
+    attributes:
+      label: Link
+    validations:
+      required: true
+  - type: textarea
+    id: why
+    attributes:
+      label: What does it give you?
+    validations:
+      required: true
+  - type: checkboxes
+    id: own
+    attributes:
+      label: Author
+      options:
+        - label: This is my own project
