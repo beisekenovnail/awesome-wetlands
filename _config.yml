@@ -1,0 +1,9 @@
+title: Awesome Wetlands
+description: Open data, tools, models and papers for wetlands, coasts and ecosystem change. Mangroves, tidal marshes, seagrass, tides, blue carbon, tipping points.
+url: https://beisekenovnail.github.io
+baseurl: /awesome-wetlands
+plugins: [jekyll-sitemap]
+defaults:
+  - scope: {path: ""}
+    values: {layout: default}
+exclude: [README.md, CONTRIBUTING.md, LICENSE, check_links.py, docs]

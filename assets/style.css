@@ -1,0 +1,29 @@
+:root { color-scheme: light dark; --page: #fff; --text: #191919; --quiet: #666; --line: #e6e8eb; --soft: #f4f6f8; --blue: #1f6fcb; }
+@media (prefers-color-scheme: dark) { :root { --page: #191919; --text: #efefef; --quiet: #9c9c9c; --line: #333; --soft: #242424; --blue: #6aaef5; } }
+* { box-sizing: border-box; }
+body { margin: 0; background: var(--page); color: var(--text); font: 16px/1.6 system-ui, -apple-system, "Segoe UI", Roboto, sans-serif; }
+main { max-width: 760px; margin: 0 auto; padding: 48px 20px; }
+h1 { font-size: 30px; line-height: 1.25; margin: 0 0 16px; letter-spacing: -.01em; text-wrap: balance; }
+h2 { font-size: 18px; margin: 32px 0 8px; }
+a { color: var(--blue); text-decoration: none; }
+a:hover { text-decoration: underline; }
+h1 img { height: 20px; vertical-align: 2px; margin-left: 6px; }
+pre { background: var(--soft); border-radius: 8px; padding: 14px 16px; overflow-x: auto; font-size: 13.5px; line-height: 1.5; }
+code { font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; font-size: .9em; }
+pre code { font-size: 1em; }
+h2 { font-size: 20px; margin: 40px 0 10px; }
+ul { padding: 0; margin: 0; list-style: none; }
+li { padding: 7px 0; border-bottom: 1px solid var(--line); }
+li > a:first-child { font-weight: 600; }
+blockquote { margin: 0 0 16px; color: var(--quiet); font-size: 18px; }
+code { background: var(--soft); border-radius: 5px; padding: 2px 6px; color: var(--quiet); font-size: 12px; }
+#contents { display: none; }
+#contents + ul { display: flex; flex-wrap: wrap; gap: 8px; margin: 16px 0; }
+#contents + ul li { border: 1px solid var(--line); border-radius: 99px; padding: 3px 12px; font-size: 14px; }
+#contents + ul a { font-weight: 400; color: inherit; }
+#search { position: sticky; top: 0; background: var(--page); padding: 12px 0; z-index: 1; }
+#search input { width: 100%; font: inherit; color: inherit; background: var(--soft); border: 1px solid var(--line); border-radius: 10px; padding: 11px 14px; }
+#search input:focus { outline: 2px solid var(--blue); outline-offset: -1px; }
+#found { color: var(--quiet); font-size: 13px; margin: 6px 2px 0; }
+.searching #contents + ul { display: none; }
+[hidden] { display: none !important; }
