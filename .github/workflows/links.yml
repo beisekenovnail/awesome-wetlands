@@ -19,8 +19,8 @@ jobs:
           python-version: "3.13"
       - run: pip install requests
       # a dead link stops a pull request, the weekly run only writes the report
-      - run: python check_links.py | tee -a "$GITHUB_STEP_SUMMARY"; exit $([ "$EVENT" = pull_request ] && echo ${PIPESTATUS[0]} || echo 0)
-        shell: bash {0}
+      - run: python check_links.py | tee -a "$GITHUB_STEP_SUMMARY"
+        shell: bash
+        continue-on-error: ${{ github.event_name != 'pull_request' }}
         env:
-          EVENT: ${{ github.event_name }}
           GITHUB_TOKEN: ${{ github.token }}
