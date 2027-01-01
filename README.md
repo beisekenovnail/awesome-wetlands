@@ -1,12 +1,10 @@
 # Awesome Wetlands [![Awesome](https://awesome.re/badge.svg)](https://awesome.re)
 
-> Open data, tools, models and papers for wetlands, coasts and ecosystem change.
+> Marshes, mangroves, tidal flats, seagrass and other land shaped by water.
 
-Data and tools are free to use. Links are checked every week. **[Search the list on the site](https://beisekenovnail.github.io/awesome-wetlands/)**
+<p align="center"><a href="https://beisekenovnail.github.io/awesome-wetlands/"><img src="assets/header.svg" alt="A heron in a tidal marsh" width="640"></a></p>
 
-<a href="https://beisekenovnail.github.io/awesome-wetlands/"><img src="docs/site.png" alt="Search for mangrove on the site" width="640"></a>
-
-**New here?** Start with [Global Mangrove Watch](https://www.globalmangrovewatch.org) for maps, [Planetary Computer](https://planetarycomputer.microsoft.com/catalog) for satellite data, the [Coastal Carbon Library](https://github.com/Smithsonian/CCN-Data-Library) for soil cores and [CoastSat](https://github.com/kvos/CoastSat) for shorelines.
+Open data, tools, models and papers for people who study wetlands, coasts and ecosystem change. [Search the list on the site](https://beisekenovnail.github.io/awesome-wetlands/).
 
 ## Contents
 
@@ -80,81 +78,81 @@ Data and tools are free to use. Links are checked every week. **[Search the list
 
 ## Tools for coasts and tides
 
-- [CoastSat](https://github.com/kvos/CoastSat) - Shorelines from Landsat and Sentinel-2. `Python`
-- [CoastSeg](https://github.com/SatelliteShorelines/CoastSeg) - Shorelines on an interactive map with image segmentation. `Python`
-- [DEA Coastlines](https://github.com/GeoscienceAustralia/dea-coastlines) - Yearly shorelines corrected for the tide. `Python`
-- [DEA Intertidal](https://github.com/GeoscienceAustralia/dea-intertidal) - Elevation and exposure of the intertidal zone. `Python`
-- [eo-tides](https://github.com/GeoscienceAustralia/eo-tides) - Adds the tide to each satellite image. `Python`
-- [pyTMD](https://github.com/pyTMD/pyTMD) - Tide prediction from global tide models. `Python`
-- [UTide](https://github.com/wesleybowman/UTide) - Tidal analysis of your own records. `Python`
-- [noaa_coops](https://github.com/GClunies/noaa_coops) - Downloads NOAA tide gauges. `Python`
-- [dataRetrieval](https://github.com/DOI-USGS/dataRetrieval) - Downloads USGS water data. `R`
-- [dataretrieval-python](https://github.com/DOI-USGS/dataretrieval-python) - The same for Python. `Python`
+- [CoastSat](https://github.com/kvos/CoastSat) - Shorelines from Landsat and Sentinel-2 (Python).
+- [CoastSeg](https://github.com/SatelliteShorelines/CoastSeg) - Shorelines on an interactive map with image segmentation (Python).
+- [DEA Coastlines](https://github.com/GeoscienceAustralia/dea-coastlines) - Yearly shorelines corrected for the tide (Python).
+- [DEA Intertidal](https://github.com/GeoscienceAustralia/dea-intertidal) - Elevation and exposure of the intertidal zone (Python).
+- [eo-tides](https://github.com/GeoscienceAustralia/eo-tides) - Adds the tide to each satellite image (Python).
+- [pyTMD](https://github.com/pyTMD/pyTMD) - Tide prediction from global tide models (Python).
+- [UTide](https://github.com/wesleybowman/UTide) - Tidal analysis of your own records (Python).
+- [noaa_coops](https://github.com/GClunies/noaa_coops) - Downloads NOAA tide gauges (Python).
+- [dataRetrieval](https://github.com/DOI-USGS/dataRetrieval) - Downloads USGS water data (R).
+- [dataretrieval-python](https://github.com/DOI-USGS/dataretrieval-python) - The same for Python (Python).
 - [DSAS](https://www.usgs.gov/centers/whcmsc/science/digital-shoreline-analysis-system-dsas) - Rates of shoreline change from USGS.
 - [Water level logger](https://github.com/beisekenovnail/water-level-logger) - Turns Solinst logger files into water depth in the browser.
 
 ## Tools for time series
 
-- [Satellite time series recipes](https://github.com/beisekenovnail/satellite-time-series-recipes) - Ten common problems with Sentinel-2, Landsat and MODIS and their fixes. `Python`
+- [Satellite time series recipes](https://github.com/beisekenovnail/satellite-time-series-recipes) - Ten common problems with Sentinel-2, Landsat and MODIS and their fixes (Python).
 - [Awesome Spectral Indices](https://github.com/awesome-spectral-indices/awesome-spectral-indices) - Formulas of spectral indices for many sensors.
-- [geemap](https://github.com/gee-community/geemap) - Earth Engine with interactive maps. `Python`
-- [xarray](https://github.com/pydata/xarray) - Arrays with time and coordinates, the base of most tools here. `Python`
-- [odc-stac](https://github.com/opendatacube/odc-stac) - Loads satellite images from open catalogs into xarray. `Python`
-- [Xee](https://github.com/google/Xee) - Opens Earth Engine collections in xarray. `Python`
-- [sits](https://github.com/e-sensing/sits) - Classification of satellite image time series. `R`
-- [LandTrendr](https://github.com/eMapR/LT-GEE) - Breaks and trends in yearly Landsat series. `Earth Engine`
-- [CCDC](https://github.com/GERSL/CCDC) - Change detection from all available Landsat images. `MATLAB`
-- [bfast](https://github.com/bfast2/bfast) - Breaks in trend and season. `R`
-- [Rbeast](https://github.com/zhaokg/Rbeast) - Change points, trend and season with their uncertainty. `R` `Python` `MATLAB`
-- [phenofit](https://github.com/eco-hydro/phenofit) - Start and end of the growing season. `R`
+- [geemap](https://github.com/gee-community/geemap) - Earth Engine with interactive maps (Python).
+- [xarray](https://github.com/pydata/xarray) - Arrays with time and coordinates, the base of most tools here (Python).
+- [odc-stac](https://github.com/opendatacube/odc-stac) - Loads satellite images from open catalogs into xarray (Python).
+- [Xee](https://github.com/google/Xee) - Opens Earth Engine collections in xarray (Python).
+- [sits](https://github.com/e-sensing/sits) - Classification of satellite image time series (R).
+- [LandTrendr](https://github.com/eMapR/LT-GEE) - Breaks and trends in yearly Landsat series (Earth Engine).
+- [CCDC](https://github.com/GERSL/CCDC) - Change detection from all available Landsat images (MATLAB).
+- [bfast](https://github.com/bfast2/bfast) - Breaks in trend and season (R).
+- [Rbeast](https://github.com/zhaokg/Rbeast) - Change points, trend and season with their uncertainty (R, Python, MATLAB).
+- [phenofit](https://github.com/eco-hydro/phenofit) - Start and end of the growing season (R).
 - [TIMESAT](https://web.nateko.lu.se/timesat/timesat.asp) - Smoothing and seasonality of satellite series.
-- [pyMannKendall](https://github.com/mmhs013/pyMannKendall) - Trend tests, also for correlated data. `Python`
+- [pyMannKendall](https://github.com/mmhs013/pyMannKendall) - Trend tests, also for correlated data (Python).
 
 ## Tipping points and resilience
 
-- [ewstools](https://github.com/ThomasMBury/ewstools) - Early warning signals in time series. `Python`
-- [EWSmethods](https://github.com/duncanobrien/EWSmethods) - Early warning signals for one or many species. `R`
-- [earlywarnings](https://cran.r-project.org/package=earlywarnings) - The classic package for early warning signals. `R`
-- [spatialwarnings](https://github.com/spatial-ews/spatialwarnings) - Early warning signals in maps. `R`
-- [CriticalTransitions.jl](https://github.com/JuliaDynamics/CriticalTransitions.jl) - Critical transitions in dynamical systems. `Julia`
-- [deep-early-warnings](https://github.com/ThomasMBury/deep-early-warnings-pnas) - Deep learning that recognises a coming transition. `Python`
+- [ewstools](https://github.com/ThomasMBury/ewstools) - Early warning signals in time series (Python).
+- [EWSmethods](https://github.com/duncanobrien/EWSmethods) - Early warning signals for one or many species (R).
+- [earlywarnings](https://cran.r-project.org/package=earlywarnings) - The classic package for early warning signals (R).
+- [spatialwarnings](https://github.com/spatial-ews/spatialwarnings) - Early warning signals in maps (R).
+- [CriticalTransitions.jl](https://github.com/JuliaDynamics/CriticalTransitions.jl) - Critical transitions in dynamical systems (Julia).
+- [deep-early-warnings](https://github.com/ThomasMBury/deep-early-warnings-pnas) - Deep learning that recognises a coming transition (Python).
 - [Early Warning Signals Toolbox](https://www.early-warning-signals.org) - Guide to the methods with examples.
 
 ## Carbon, fluxes and species
 
-- [REddyProc](https://github.com/EarthyScience/REddyProc) - Gap filling and partitioning of eddy covariance fluxes. `R`
-- [amerifluxr](https://github.com/chuhousen/amerifluxr) - Downloads AmeriFlux data. `R`
-- [BlueCarbon](https://github.com/EcologyR/BlueCarbon) - Carbon stocks and burial rates from soil cores. `R`
-- [NEON utilities](https://github.com/NEONScience/NEON-utilities) - Downloads and joins NEON data. `R`
-- [rgbif](https://github.com/ropensci/rgbif) - Species records from GBIF. `R`
-- [vegan](https://github.com/vegandevs/vegan) - Ordination and diversity for community ecology. `R`
+- [REddyProc](https://github.com/EarthyScience/REddyProc) - Gap filling and partitioning of eddy covariance fluxes (R).
+- [amerifluxr](https://github.com/chuhousen/amerifluxr) - Downloads AmeriFlux data (R).
+- [BlueCarbon](https://github.com/EcologyR/BlueCarbon) - Carbon stocks and burial rates from soil cores (R).
+- [NEON utilities](https://github.com/NEONScience/NEON-utilities) - Downloads and joins NEON data (R).
+- [rgbif](https://github.com/ropensci/rgbif) - Species records from GBIF (R).
+- [vegan](https://github.com/vegandevs/vegan) - Ordination and diversity for community ecology (R).
 
 ## Models
 
-- [InVEST](https://github.com/natcap/invest) - Ecosystem services, including coastal blue carbon and coastal vulnerability. `Python`
-- [rCMEM](https://github.com/tilbud/rCMEM) - Marsh elevation and carbon under sea level rise. `R`
+- [InVEST](https://github.com/natcap/invest) - Ecosystem services, including coastal blue carbon and coastal vulnerability (Python).
+- [rCMEM](https://github.com/tilbud/rCMEM) - Marsh elevation and carbon under sea level rise (R).
 - [SLAMM](https://warrenpinnacle.com/prof/SLAMM/index.html) - How marshes move and change when the sea rises.
 - [ICM](https://github.com/CPRA-MP/ICM) - Integrated model of the Louisiana coast: water, vegetation and land.
-- [ICM for small marshes](https://github.com/beisekenovnail/icm-coastal-marsh-model) - Daily water level and salinity of a small coastal marsh, based on ICM. `Fortran` `Python`
+- [ICM for small marshes](https://github.com/beisekenovnail/icm-coastal-marsh-model) - Daily water level and salinity of a small coastal marsh, based on ICM (Fortran, Python).
 - [Delft3D](https://github.com/Deltares/Delft3D) - Flow, waves, sediment and morphology.
 - [SCHISM](https://github.com/schism-dev/schism) - Flow from rivers and creeks to the ocean on one grid.
 - [XBeach](https://oss.deltares.nl/web/xbeach) - Storm impact on beaches, dunes and barrier islands.
-- [pyDeltaRCM](https://github.com/DeltaRCM/pyDeltaRCM) - Growth of river deltas. `Python`
-- [pyMANGA](https://github.com/pymanga/pyMANGA) - Growth and competition of mangrove trees. `Python`
-- [Landlab](https://github.com/landlab/landlab) - Toolkit to build models of the land surface. `Python`
+- [pyDeltaRCM](https://github.com/DeltaRCM/pyDeltaRCM) - Growth of river deltas (Python).
+- [pyMANGA](https://github.com/pymanga/pyMANGA) - Growth and competition of mangrove trees (Python).
+- [Landlab](https://github.com/landlab/landlab) - Toolkit to build models of the land surface (Python).
 
 ## Machine learning
 
-- [TorchGeo](https://github.com/torchgeo/torchgeo) - Datasets and pretrained models for satellite images. `Python`
-- [TerraTorch](https://github.com/torchgeo/terratorch) - Fine-tuning of foundation models for the Earth. `Python`
-- [Clay](https://github.com/Clay-foundation/model) - Open foundation model of the Earth. `Python`
-- [segment-geospatial](https://github.com/opengeos/segment-geospatial) - Segment Anything for maps and images. `Python`
-- [Segmentation Gym](https://github.com/Doodleverse/segmentation_gym) - Training of segmentation models for coasts and landforms. `Python`
+- [TorchGeo](https://github.com/torchgeo/torchgeo) - Datasets and pretrained models for satellite images (Python).
+- [TerraTorch](https://github.com/torchgeo/terratorch) - Fine-tuning of foundation models for the Earth (Python).
+- [Clay](https://github.com/Clay-foundation/model) - Open foundation model of the Earth (Python).
+- [segment-geospatial](https://github.com/opengeos/segment-geospatial) - Segment Anything for maps and images (Python).
+- [Segmentation Gym](https://github.com/Doodleverse/segmentation_gym) - Training of segmentation models for coasts and landforms (Python).
 - [Satellite image deep learning](https://github.com/satellite-image-deep-learning/techniques) - Large collection of methods with code.
 
 ## Key papers
 
-Wetlands and sea level
+### Wetlands and sea level
 
 - [Responses of coastal wetlands to rising sea level](https://doi.org/10.1890/0012-9658(2002)083%5B2869:ROCWTR%5D2.0.CO;2) - Morris et al. 2002.
 - [Tidal wetland stability in the face of human impacts and sea-level rise](https://doi.org/10.1038/nature12856) - Kirwan and Megonigal 2013.
@@ -163,27 +161,27 @@ Wetlands and sea level
 - [Widespread retreat of coastal habitat is likely at warming levels above 1.5 °C](https://doi.org/10.1038/s41586-023-06448-z) - Saintilan et al. 2023.
 - [Extensive global wetland loss over the past three centuries](https://doi.org/10.1038/s41586-022-05572-6) - Fluet-Chouinard et al. 2023.
 
-Carbon and value
+### Carbon and value
 
 - [A blueprint for blue carbon](https://doi.org/10.1890/110004) - Mcleod et al. 2011.
 - [The value of estuarine and coastal ecosystem services](https://doi.org/10.1890/10-1510.1) - Barbier et al. 2011.
 - [Global hotspots of salt marsh change and carbon emissions](https://doi.org/10.1038/s41586-022-05355-z) - Campbell et al. 2022.
 
-Tipping points
+### Tipping points
 
 - [Early-warning signals for critical transitions](https://doi.org/10.1038/nature08227) - Scheffer et al. 2009.
 - [Methods for detecting early warnings of critical transitions in time series](https://doi.org/10.1371/journal.pone.0041010) - Dakos et al. 2012.
-- [Vegetation recovery in tidal marshes reveals critical slowing down](https://doi.org/10.1038/ncomms15811) - van Belzen et al. 2017.
+- [Vegetation recovery in tidal marshes reveals critical slowing down](https://doi.org/10.1038/ncomms15811) - Van Belzen et al. 2017.
 - [Pronounced loss of Amazon rainforest resilience since the early 2000s](https://doi.org/10.1038/s41558-022-01287-8) - Boulton et al. 2022.
 - [Reliability of resilience estimation based on multi-instrument time series](https://doi.org/10.5194/esd-14-173-2023) - Smith et al. 2023.
 
 ## Books and courses
 
 - [Cloud-Based Remote Sensing with Google Earth Engine](https://www.eefabook.org) - Free book with exercises, from the basics to applications.
-- [Spatial Data Science](https://r-spatial.org/book/) - Free book on maps and spatial statistics. `R`
-- [Geocomputation with R](https://r.geocompx.org) - Free book on geographic data. `R`
-- [Geocomputation with Python](https://py.geocompx.org) - The same for Python. `Python`
-- [Forecasting: Principles and Practice](https://otexts.com/fpp3/) - Free book on time series. `R`
+- [Spatial Data Science](https://r-spatial.org/book/) - Free book on maps and spatial statistics (R).
+- [Geocomputation with R](https://r.geocompx.org) - Free book on geographic data (R).
+- [Geocomputation with Python](https://py.geocompx.org) - The same for Python (Python).
+- [Forecasting: Principles and Practice](https://otexts.com/fpp3/) - Free book on time series (R).
 
 ## Communities
 
@@ -201,8 +199,10 @@ Tipping points
 - [Awesome Open Hydrology](https://github.com/Open-Environmental-Science/awesome-open-hydrology) - Resources for hydrologists.
 - [Awesome Deep Ecology](https://github.com/patrickcgray/awesome-deep-ecology) - Deep learning in ecology.
 
-## Add a link
+## Contributing
 
 Know something that should be here? [Suggest it](https://github.com/beisekenovnail/awesome-wetlands/issues/new/choose) or read [how to contribute](https://github.com/beisekenovnail/awesome-wetlands/blob/main/CONTRIBUTING.md).
 
-Made by [Nail Beisekenov](https://nailbeisekenov.com), who also wrote TIDE, Satellite time series recipes, Water level logger and ICM for small marshes. License: [CC BY 4.0](https://github.com/beisekenovnail/awesome-wetlands/blob/main/LICENSE).
+## Footnotes
+
+Made by [Nail Beisekenov](https://nailbeisekenov.com), who also wrote TIDE, Satellite time series recipes, Water level logger and ICM for small marshes.
