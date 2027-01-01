@@ -4,6 +4,8 @@
 
 Data and tools are free to use. Links are checked every week. **[Search the list on the site](https://beisekenovnail.github.io/awesome-wetlands/)**
 
+<a href="https://beisekenovnail.github.io/awesome-wetlands/"><img src="docs/site.png" alt="Search for mangrove on the site" width="640"></a>
+
 **New here?** Start with [Global Mangrove Watch](https://www.globalmangrovewatch.org) for maps, [Planetary Computer](https://planetarycomputer.microsoft.com/catalog) for satellite data, the [Coastal Carbon Library](https://github.com/Smithsonian/CCN-Data-Library) for soil cores and [CoastSat](https://github.com/kvos/CoastSat) for shorelines.
 
 ## Contents
@@ -201,6 +203,6 @@ Tipping points
 
 ## Add a link
 
-Know something that should be here? [Suggest it](https://github.com/beisekenovnail/awesome-wetlands/issues/new/choose) or read [how to contribute](CONTRIBUTING.md).
+Know something that should be here? [Suggest it](https://github.com/beisekenovnail/awesome-wetlands/issues/new/choose) or read [how to contribute](https://github.com/beisekenovnail/awesome-wetlands/blob/main/CONTRIBUTING.md).
 
-Made by [Nail Beisekenov](https://nailbeisekenov.com), who also wrote TIDE, Satellite time series recipes, Water level logger and ICM for small marshes. License: [CC BY 4.0](LICENSE).
+Made by [Nail Beisekenov](https://nailbeisekenov.com), who also wrote TIDE, Satellite time series recipes, Water level logger and ICM for small marshes. License: [CC BY 4.0](https://github.com/beisekenovnail/awesome-wetlands/blob/main/LICENSE).
