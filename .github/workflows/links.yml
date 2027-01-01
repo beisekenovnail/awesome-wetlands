@@ -1,11 +1,10 @@
 name: Links
 
 on:
-  push:
-    branches: [main]
   pull_request:
   schedule:
     - cron: "0 7 * * 1"
+  workflow_dispatch:
 
 permissions:
   contents: read
@@ -19,6 +18,9 @@ jobs:
         with:
           python-version: "3.13"
       - run: pip install requests
-      - run: python check_links.py
+      # a dead link stops a pull request, the weekly run only writes the report
+      - run: python check_links.py | tee -a "$GITHUB_STEP_SUMMARY"; exit $([ "$EVENT" = pull_request ] && echo ${PIPESTATUS[0]} || echo 0)
+        shell: bash {0}
         env:
+          EVENT: ${{ github.event_name }}
           GITHUB_TOKEN: ${{ github.token }}
