@@ -6,4 +6,4 @@ plugins: [jekyll-sitemap]
 defaults:
   - scope: {path: ""}
     values: {layout: default}
-exclude: [README.md, CONTRIBUTING.md, LICENSE, check_links.py, docs]
+exclude: [README.md, CITATION.cff, CONTRIBUTING.md, LICENSE, check_links.py, docs]
