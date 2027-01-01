@@ -11,7 +11,7 @@ A link fits if it
 Add it to the end of the section that fits best:
 
 ```markdown
-- [Name](https://link) - What it gives you, in one short sentence. `Python`
+- [Name](https://link) - What it gives you, in one short sentence (Python).
 ```
 
 Please say if the project is your own.
